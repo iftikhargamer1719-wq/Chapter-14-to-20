@@ -1,5 +1,3 @@
-// Questions are written as comments. document.write() is used for the required answers/output.
-
 // Chapter 1: Arrays
 
 // Q1. Declare an empty array using JS literal notation.
@@ -120,8 +118,6 @@ for (var i = 0; i < phones.length; i++) {
     document.write("<option>" + phones[i] + "</option>");
 }
 document.write("</select>");
-
-// Chapter 2: Arrays and Loops
 
 // Chapter 2: Arrays and Loops
 
